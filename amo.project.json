@@ -1,0 +1,14 @@
+{
+  "schema": "desarrollamo.project.v1",
+  "repository": "amoedo7/INRED",
+  "name": "INRED",
+  "ecosystem": "DesarrollAMO",
+  "type": "reserved-placeholder",
+  "lifecycle": "placeholder",
+  "visibility": "public",
+  "source_of_truth": false,
+  "production_url": null,
+  "related": [],
+  "reviewed_at": "2026-08-18",
+  "notes": ["Purpose is not evidenced by repository content; intentionally left undefined until real context is recovered."]
+}
